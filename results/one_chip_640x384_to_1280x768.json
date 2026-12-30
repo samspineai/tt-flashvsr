@@ -1,0 +1,133 @@
+{
+ "input": [
+  640,
+  384
+ ],
+ "output": [
+  1280,
+  768
+ ],
+ "frames": 89,
+ "act": "fp32",
+ "steps": [
+  {
+   "step": 0,
+   "lq_cpu_s": 9.98,
+   "lq_chip_s": 5.966,
+   "lq_pcc": 1.0,
+   "tokens": 23040,
+   "dit_chip_s": 13.84,
+   "mask_keep": 0.662,
+   "dead_rows": 0,
+   "dec_chip_s": 20.002,
+   "frames": 21
+  },
+  {
+   "step": 1,
+   "lq_cpu_s": 3.23,
+   "lq_chip_s": 0.265,
+   "lq_pcc": 1.0,
+   "tokens": 7680,
+   "dit_chip_s": 5.233,
+   "mask_keep": 0.496,
+   "dead_rows": 0,
+   "dec_chip_s": 1.223,
+   "frames": 8
+  },
+  {
+   "step": 2,
+   "lq_cpu_s": 3.22,
+   "lq_chip_s": 0.258,
+   "lq_pcc": 1.0,
+   "tokens": 7680,
+   "dit_chip_s": 2.25,
+   "mask_keep": 0.496,
+   "dead_rows": 0,
+   "dec_chip_s": 1.206,
+   "frames": 8
+  },
+  {
+   "step": 3,
+   "lq_cpu_s": 3.15,
+   "lq_chip_s": 0.259,
+   "lq_pcc": 1.0,
+   "tokens": 7680,
+   "dit_chip_s": 2.248,
+   "mask_keep": 0.496,
+   "dead_rows": 0,
+   "dec_chip_s": 1.216,
+   "frames": 8
+  },
+  {
+   "step": 4,
+   "lq_cpu_s": 3.27,
+   "lq_chip_s": 0.258,
+   "lq_pcc": 1.0,
+   "tokens": 7680,
+   "dit_chip_s": 2.245,
+   "mask_keep": 0.496,
+   "dead_rows": 0,
+   "dec_chip_s": 1.219,
+   "frames": 8
+  },
+  {
+   "step": 5,
+   "lq_cpu_s": 3.2,
+   "lq_chip_s": 0.261,
+   "lq_pcc": 1.0,
+   "tokens": 7680,
+   "dit_chip_s": 2.246,
+   "mask_keep": 0.496,
+   "dead_rows": 0,
+   "dec_chip_s": 1.207,
+   "frames": 8
+  },
+  {
+   "step": 6,
+   "lq_cpu_s": 3.21,
+   "lq_chip_s": 0.26,
+   "lq_pcc": 1.0,
+   "tokens": 7680,
+   "dit_chip_s": 2.242,
+   "mask_keep": 0.496,
+   "dead_rows": 0,
+   "dec_chip_s": 1.215,
+   "frames": 8
+  },
+  {
+   "step": 7,
+   "lq_cpu_s": 3.19,
+   "lq_chip_s": 0.26,
+   "lq_pcc": 1.0,
+   "tokens": 7680,
+   "dit_chip_s": 2.24,
+   "mask_keep": 0.496,
+   "dead_rows": 0,
+   "dec_chip_s": 1.217,
+   "frames": 8
+  },
+  {
+   "step": 8,
+   "lq_cpu_s": 3.17,
+   "lq_chip_s": 0.258,
+   "lq_pcc": 1.0,
+   "tokens": 7680,
+   "dit_chip_s": 2.25,
+   "mask_keep": 0.496,
+   "dead_rows": 0,
+   "dec_chip_s": 1.22,
+   "frames": 8
+  }
+ ],
+ "load_s": 5.5,
+ "decode_cpu_s": 173.82,
+ "dec_pcc_chip_vs_cpu": 0.999972,
+ "dec_psnr_chip_vs_cpu_db": 48.95,
+ "frames_out": 85,
+ "lq_cpu_total_s": 35.62,
+ "lq_chip_total_s": 8.04,
+ "dit_chip_total_s": 34.79,
+ "dec_chip_total_s": 29.72,
+ "steady_chip_s_per_8_frames": 3.719,
+ "steady_chip_fps": 2.15
+}

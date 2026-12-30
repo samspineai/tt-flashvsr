@@ -1,0 +1,63 @@
+{
+ "input": [
+  320,
+  192
+ ],
+ "output": [
+  640,
+  384
+ ],
+ "frames": 41,
+ "act": "fp32",
+ "steps": [
+  {
+   "step": 0,
+   "lq_cpu_s": 2.89,
+   "lq_chip_s": 6.591,
+   "lq_pcc": 1.0,
+   "tokens": 5760,
+   "dit_chip_s": 2.344,
+   "mask_keep": 0.991,
+   "dead_rows": 0,
+   "dec_chip_s": 15.051,
+   "frames": 21
+  },
+  {
+   "step": 1,
+   "lq_cpu_s": 0.95,
+   "lq_chip_s": 0.074,
+   "lq_pcc": 1.0,
+   "tokens": 1920,
+   "dit_chip_s": 0.556,
+   "mask_keep": 0.992,
+   "dead_rows": 0,
+   "dec_chip_s": 0.224,
+   "frames": 8
+  },
+  {
+   "step": 2,
+   "lq_cpu_s": 0.92,
+   "lq_chip_s": 0.073,
+   "lq_pcc": 1.0,
+   "tokens": 1920,
+   "dit_chip_s": 0.367,
+   "mask_keep": 0.992,
+   "dead_rows": 0,
+   "dec_chip_s": 0.226,
+   "frames": 8
+  }
+ ],
+ "load_s": 5.6,
+ "latents_pcc_vs_ref": 0.9999,
+ "decode_cpu_s": 18.59,
+ "dec_pcc_chip_vs_cpu": 0.999974,
+ "dec_psnr_chip_vs_cpu_db": 49.05,
+ "frames_out": 37,
+ "psnr_tt_vs_ref_db": 49.74,
+ "psnr_ref_vs_bicubic_db": 29.71,
+ "frames_pcc_vs_ref": 0.99993,
+ "lq_cpu_total_s": 4.76,
+ "lq_chip_total_s": 6.74,
+ "dit_chip_total_s": 3.27,
+ "dec_chip_total_s": 15.5
+}
