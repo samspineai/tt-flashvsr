@@ -25,7 +25,8 @@ The model always runs at one time step, so all time modulation is folded into co
 | Total | 3.7 s (2.1 frames per second) | |
 
 The first two steps build programs and take about 60 s together. Against the official code on the same inputs:
-projector PCC 1.0, transformer PCC 0.9999+, decoder 49 dB PSNR. At 320x192 -> 640x384 the finished frames of the
+projector PCC 1.0, decoder 49 dB PSNR, transformer output PCC 0.9999+ when the sparse mask keeps nearly every block
+(99%) and 0.9994 in the test, where it keeps only 25 to 33%. At 320x192 -> 640x384 the finished frames of the
 whole pipeline are about 50 dB PSNR from the official pipeline's.
 
 ## Run
