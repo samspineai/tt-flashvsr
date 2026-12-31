@@ -1,5 +1,7 @@
 # tt-flashvsr
 
+[![checks](https://github.com/samspineai/tt-flashvsr/actions/workflows/ci.yml/badge.svg)](https://github.com/samspineai/tt-flashvsr/actions/workflows/ci.yml)
+
 [FlashVSR](https://github.com/OpenImagingLab/FlashVSR) v1.1, a one-step streaming video upscaler, running entirely on
 **one Tenstorrent Blackhole chip** with TTNN. All three networks are on the chip: the input projector, the 30-block
 streaming transformer and the small decoder.
@@ -61,3 +63,12 @@ Weights (about 6.4 GB) download from [JunhaoZhuang/FlashVSR-v1.1](https://huggin
 
 FlashVSR is by Zhuang et al. ([paper](https://arxiv.org/abs/2510.12747), Apache-2.0); this repository holds no weights
 and fetches the official code separately. This port is Apache-2.0. Not affiliated with Tenstorrent.
+
+## Checks without hardware
+
+```bash
+pip install pytest && python -m pytest tests -q
+```
+
+Every test should pass in a few seconds. They cover file syntax, links and stray machine paths, not behavior on a
+chip. [AGENTS.md](AGENTS.md) is a short guide for coding agents: what to run first and what needs hardware.
