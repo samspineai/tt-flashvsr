@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- README wording only: which size each accuracy figure was measured at, timings labeled as wall time, host work and
+  precision per part stated, warm-up time taken from `results/`. No change to the chip code or to any measured number.
+
 ## 0.1.1
 
 - Checks that run without Tenstorrent hardware (`python -m pytest tests -q`) and a CI workflow that runs them.

@@ -33,8 +33,9 @@ The weights and the official code are not in this repository. Downloading them i
 - Run one chip job at a time. A second process that opens the same chip fails or hangs.
 - Do not reset or flash a card unasked. If a run hangs, stop the process and report it.
 - Tested on tt-metal commit `88318876`. On another commit, run the chip test first.
-- The transformer's accuracy depends on how many blocks its sparse mask keeps. The README states both cases; keep
-  both when quoting.
+- The transformer's accuracy depends on how many blocks its sparse mask keeps. The README states both cases and the
+  size each was measured at; keep them when quoting. It was not measured at 1280x768.
+- No script in this repository writes the files in `results/`. Do not describe them as reproducible from the demo.
 
 ## Changing things
 
